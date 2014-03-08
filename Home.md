@@ -10,6 +10,9 @@ We are targeting following features:
 * Different AIs
 * A big research tree for more components
 
+Further Reading:
+* [Components](https://github.com/Jojendersie/Monolith/wiki/Components)
+
 Current Stand (08.03.2014):
 * Technical demo for large dynamic voxel models
 * Font rendering and GUI beginnings
