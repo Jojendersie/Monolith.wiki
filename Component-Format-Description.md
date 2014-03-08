@@ -1,0 +1,44 @@
+Excerpt from the voxel.json:
+
+    {
+      "PerVoxelInfo": [
+        {
+          "Name": "Water",
+          "Solid": true,
+          "Mass": 1.0,
+          "Activision Energy:": 334000.0,
+          "Reaction Energy": 0.0,
+          "Water": 10,
+          "Minerals": 0,
+          "Metals": 0,
+          "Rare Metals": 0,
+          "Alloys": 0,
+          "Polymers": 0,
+          "Materials": [0, 0x86DCCB29],
+          "TextureResolution": 2,
+          "Texture": [0 , 0, 0 , 1, 1, 0, 0, 0],
+          "Border Texture": [0 , 0, 0 , 1, 1, 0, 0, 0]
+        },
+        {
+          "Name": "Stone"
+        }
+      ]
+    }
+
+The file consists of an array of component/voxel descriptions. Each component should define all properties from the given excerpt. Later in the project there will be meaningful warnings and defaults. Currently it would just crash.
+The properties:
+* **Name**: The name of the component in game
+* **Solid**: Boolean value required for rendering: a component is solid if its volume texture does not have holes. The solid property makes things faster.
+* **Mass**: Mass in _[kg]_ per voxel
+* **Activision Energy**: Energy in _[J]_ required to evaporate this material (used for destruction)
+* **Reaction Energy**: What happens on destruction. Positive values mean exothermic reaction. _[J]_
+* **Water**: Amount of Water resource
+* **Minerals**: Amount of Mineral resource
+* **Metals**: Amount of Metals resource
+* **Rare Metals**: Amount of Rare Metal resource
+* **Alloys**: Amount of Alloys resource
+* **Polymers**: Amount of Polymers resource
+* **Colors**: A lookup table for the following volume textures
+* **TextureResolution**: Side length of the volume textures. Eg. 2 means 2x2x2 = 8 voxels
+* **Texture**: Stand alone texture for a component. Define `TextureResolution`^3 values in [0,n] where n is the size of the `Colors` table.
+* **Border Texture**: Texture with the same definition as `Texture`. This one is used to create a transition between components if it has a neighbor.
