@@ -6,7 +6,7 @@ Excerpt from the voxel.json:
           "Name": "Water",
           "Solid": true,
           "Mass": 1.0,
-          "Activision Energy:": 334000.0,
+          "Threshold Energy": 334000.0,
           "Reaction Energy": 0.0,
           "Water": 10,
           "Minerals": 0,
@@ -30,7 +30,7 @@ The properties:
 * **Name**: The name of the component in game
 * **Solid**: Boolean value required for rendering: a component is solid if its volume texture does not have holes. The solid property makes things faster.
 * **Mass**: Mass in _[kg]_ per voxel
-* **Activision Energy**: Energy in _[J]_ required to evaporate this material (used for destruction)
+* **Threshold Energy**: Energy in _[J]_ required to evaporate this material (used for destruction)
 * **Reaction Energy**: What happens on destruction. Positive values mean exothermic reaction. _[J]_
 * **Water**: Amount of Water resource
 * **Minerals**: Amount of Mineral resource
