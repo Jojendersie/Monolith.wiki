@@ -31,4 +31,4 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 ## Assemblers
 
 # Creating and Changing Types
-The appearance and properties of components are defined by a json file. On this page you will find a description of the file content.
+The appearance and properties of components are defined by a json file. On [this page](https://github.com/Jojendersie/Monolith/wiki/Component-Format-Description) you will find a description of the file content.
