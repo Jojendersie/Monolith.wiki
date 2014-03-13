@@ -9,6 +9,7 @@ We are targeting following features:
 * Multiplayer
 * Different AIs
 * A big research tree for more components
+* (custom scripts to automate modell processes)
 
 Further Reading:
 * [Components](https://github.com/Jojendersie/Monolith/wiki/Components)
