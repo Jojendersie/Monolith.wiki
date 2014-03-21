@@ -8,12 +8,12 @@ Excerpt from the voxel.json:
           "Mass": 1.0,
           "Threshold Energy": 334000.0,
           "Reaction Energy": 0.0,
-          "Water": 10,
-          "Minerals": 0,
+          "Hydrogen": 10,
+          "Carbon": 0,
           "Metals": 0,
-          "Rare Metals": 0,
-          "Alloys": 0,
-          "Polymers": 0,
+          "Rare Earth Elements": 0,
+          "Semiconductors": 0,
+          "Heisenbergium": 0,
           "Materials": [0, 0x86DCCB29],
           "TextureResolution": 2,
           "Texture": [0 , 0, 0 , 1, 1, 0, 0, 0],
@@ -32,12 +32,12 @@ The properties:
 * **Mass**: Mass in _[kg]_ per voxel
 * **Threshold Energy**: Energy in _[J]_ required to evaporate this material (used for destruction)
 * **Reaction Energy**: What happens on destruction. Positive values mean exothermic reaction. _[J]_
-* **Water**: Amount of Water resource
-* **Minerals**: Amount of Mineral resource
+* **Hydrogen**: Amount of Hydrogen resource
+* **Carbon**: Amount of Carbon resource
 * **Metals**: Amount of Metals resource
-* **Rare Metals**: Amount of Rare Metal resource
-* **Alloys**: Amount of Alloys resource
-* **Polymers**: Amount of Polymers resource
+* **Rare Earth Elements**: Amount of Rare Metal resource
+* **Semiconductors**: Amount of Semiconductor resource
+* **Heisenbergium**: Amount of Heisenbergium resource - the special element in this game (it is somewhat unsharp)
 * **Colors**: A lookup table for the following volume textures
 * **TextureResolution**: Side length of the volume textures. Eg. 2 means 2x2x2 = 8 voxels
 * **Texture**: Stand alone texture for a component. Define `TextureResolution`^3 values in [0,n] where n is the size of the `Colors` table.
