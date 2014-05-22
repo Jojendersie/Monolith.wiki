@@ -17,4 +17,6 @@ Its going to be something creative:
 - Fog of war: A player who has seen something must not necessarily have the newest info
 - Most large objects were created generic -> only incremental patches required (if number of changes too large it could be better to sync the remaining object)
 - Physic simulation should do as few as possible redundant work
+- Fixed step size physic - should be the same on all systems
 - Sparsity of space should be an advantage
+- LAN only?
