@@ -7,3 +7,14 @@ Its going to be something creative:
 # External Links / Readings
 
 - http://www.gamasutra.com/view/feature/3094/1500_archers_on_a_288_network_.php
+
+# Requirements (Brainstorming)
+
+- ~1000 entities, number scales primary with the number of solar systems
+- Games with less players can be played on smaller maps -> number scales with number of players
+- Hide away: other algos should not get more complicated because of network
+- A player must only have information about everything he/his entities see
+- Fog of war: A player who has seen something must not necessarily have the newest info
+- Most large objects were created generic -> only incremental patches required (if number of changes too large it could be better to sync the remaining object)
+- Physic simulation should do as few as possible redundant work
+- Sparsity of space should be an advantage
