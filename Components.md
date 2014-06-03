@@ -30,5 +30,17 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 
 ## Assemblers
 
+## Computer
+Version I:
+- components are attached to computer
+- there is one central computer which defines the controlling player
+- a computer has one energy-output-bar which is distributed to all attached units equaly
+- if increasing energy all others are reduced automatically
+- treeview / listview for all computers
+
+Version II:
+- there is a fixed energy distribution scheme (weapon, shield) / small maximum number of computers
+- the energy level is controlled with a circle menu
+
 # Creating and Changing Types
 The appearance and properties of components are defined by a json file. On [this page](https://github.com/Jojendersie/Monolith/wiki/Component-Format-Description) you will find a description of the file content.
