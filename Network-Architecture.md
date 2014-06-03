@@ -20,3 +20,41 @@ Its going to be something creative:
 - Fixed step size physic - should be the same on all systems
 - Sparsity of space should be an advantage
 - LAN only?
+
+# Usecases
+
+- A user gives Input: Quick and guaranteed
+- A weapon fires: one has ground truth
+- Something active is destroyed (a weapon): visible simulation != damage (only one can handle damage)
+- Something is created: AI decision
+- Entities appear/destroy
+- Movement simulation: local simulation + sync
+- Collision detection/resolve: heavy task + sync
+- Pause
+- Chat
+
+# Mechanics
+
+- Create/Destroy entity
+- Modify a model (add/remove components)
+- Commandos: New target for AI
+- Chatmessages
+- Physical state updates
+- Gamemaking: Player dead, Pause, Connection loss, Game Over
+- Gamestart: sync time, create universe
+- Object Properties: store, AI meta information
+
+# Architecture
+- Rendering is parallel: mutex locks when transformation updates
+- Dedicated server: server/client jobs
+- Fixed timestep: N fps movement (server and client)
+  - server sends syncs
+  - every M steps everybody send I am ready -> global slow down if necessary
+- Collision detection: Server only (parallel), sends updates
+- Player Commands: Use server round-trip time to estimate a time step where to start the execution
+  - the server is the ground truth -> if it starts in time the player will see no influence
+    if it fails it will reset the player
+- Threads: Render, Movement (+Input + Poll syncs), Update(receives network update changes)
+- Sync:
+  - UDP syncs for small amounts of objects (round trip through all objects)
+  - some messages are handled in parallel (poll and decide)
