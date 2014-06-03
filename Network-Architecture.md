@@ -58,3 +58,7 @@ Its going to be something creative:
 - Sync:
   - UDP syncs for small amounts of objects (round trip through all objects)
   - some messages are handled in parallel (poll and decide)
+- Messages:
+  - Broadcast, To server
+  - No guarantee ("UDP"), must reach target, must reach in correct order ("TCP")
+  - Class hierarchy for serialization/deserialization
