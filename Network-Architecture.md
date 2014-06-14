@@ -7,6 +7,7 @@ Its going to be something creative:
 # External Links / Readings
 
 - http://www.gamasutra.com/view/feature/3094/1500_archers_on_a_288_network_.php
+- http://www.gamasutra.com/view/feature/3230/dead_reckoning_latency_hiding_for_.php
 
 # Requirements (Brainstorming)
 
