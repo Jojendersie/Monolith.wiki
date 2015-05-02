@@ -25,6 +25,9 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 - There is at most one shield voxel layer (26 neighborhood must contain a real voxel)
 
 ## Sensors
+- Each sensor has a range dependent on the energy input
+- The maximum energy is clamped
+- Efficiency is increased with the number: distMult ~ sqrt(n)
 
 ## Explosives
 
