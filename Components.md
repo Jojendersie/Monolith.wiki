@@ -19,6 +19,10 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 ## Hulls
 
 ## Shields
+- Spawns shield voxels (takes a lot of energy)
+- Needs continuous energy to preserve spawned voxel
+- Shield-Voxels have different durability (until destruction) and shields to regenerate with different speed
+- There is at most one shield voxel layer (26 neighborhood must contain a real voxel)
 
 ## Sensors
 
