@@ -25,6 +25,11 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 ## Explosives
 
 ## Weapons
+- Can have different cool downs and fire timings
+- Whenever firing a single ray cast is done
+  - if this would hit the own ship the weapon does not fire
+  - otherwise it is considered as non-self hit, even if rotations later on may lead to incorrect animations
+- Target is given from parent computer
 
 ## Miners
 
@@ -34,13 +39,14 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 Version I:
 - components are attached to computer
 - there is one central computer which defines the controlling player
-- a computer has one energy-output-bar which is distributed to all attached units equaly
+- a computer has one energy-output-bar which is distributed to all attached units controllable
 - if increasing energy all others are reduced automatically
 - treeview / listview for all computers
+- contain a script
 
-Version II:
-- there is a fixed energy distribution scheme (weapon, shield) / small maximum number of computers
-- the energy level is controlled with a circle menu
+// Version II:
+// - there is a fixed energy distribution scheme (weapon, shield) / small maximum number of computers
+// - the energy level is controlled with a circle menu
 
 # Creating and Changing Types
 The appearance and properties of components are defined by a json file. On [this page](https://github.com/Jojendersie/Monolith/wiki/Component-Format-Description) you will find a description of the file content.
