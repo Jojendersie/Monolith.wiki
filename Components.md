@@ -50,3 +50,6 @@ Version I:
 
 # Creating and Changing Types
 The appearance and properties of components are defined by a json file. On [this page](https://github.com/Jojendersie/Monolith/wiki/Component-Format-Description) you will find a description of the file content.
+
+# Design
+- The target resolution is 16x16. Dynamic resolution handling is theoretically possible but not implemented
