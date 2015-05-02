@@ -7,12 +7,34 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 
 # Types
 ## Reactors
+- always create energy
 
-### ... TODO fill
+### ... TODO enumerate
 
 ## Energy Reservoirs
+- capacity
+- maximum load and output energy flow
+- grouped by computer systems
+- energy is managed per group (if one is destroyed an the rest has enough capacity no energy is lost)
 
 ## Storages
+- can contain components and resources
+- capacity 1x life form = 5x component = 50x resources
+- capacity may be larger than one component
+- not controlled by computers
+- local clustering increases efficiency
+  - e.g. 15x resources, 1x component then 2x storage -> 30x res and 2xcomponents
+  - X% bonus for each shared side with another storage
+- may contain living beings (live support)
+  - compressing humans may lead to uncomfortable feelings ^^
+
+## Live support
+- enables live support for neighboured storage
+- maximum number of storage voxels fixed
+
+## Cockpit
+- defines the camera points
+- multiple cockpits allow switches
 
 ## Engines
 
