@@ -44,4 +44,5 @@ The properties:
 * **TextureResolution**: Side length of the volume textures. Eg. 2 means 2x2x2 = 8 voxels. Target default resolution is 16. Any smaller versions will be generated automatically.
 * **Texture**: Stand alone texture for a component. Define `TextureResolution`^3 values in [0,n] where n is the size of the `Colors` table.
 * **Border Texture**: Texture with the same definition as `Texture`. This one is used to create a transition between components if it has a neighbor.
-* **additional information**: Certain components have more than the properties described above depending on there function. To acquire there names look up in the already existing components.
+* **additional information**: Certain components have more than the properties described above depending on there function.
+    * tesr
