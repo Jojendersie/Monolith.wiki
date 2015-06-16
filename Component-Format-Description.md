@@ -46,6 +46,7 @@ The properties:
 * **Border Texture**: Texture with the same definition as `Texture`. This one is used to create a transition between components if it has a neighbor.
 * **Component Type": ["Drive", "Weapon", "Shield", "Storage", "Computer", "Static", "Sensor"]
 * **additional information**: Certain components have more than the properties described above depending on there function.
+    * **Energy Output** _[kJ/s]_ Maximum energy output of the component. Reactors can always provide that energy.
     * **Energy Drain** _[kJ/s]_ Maximum energy usage of the component. This information is valid for: Weapons, Shields, Drives, Sensors and Lifesupport
     * **Damage** Damage per shot in _[kJ]_
     * **Cooldown** Time in _[s]_ between shots at maximum energy supply. If energy supply is smaller the cooldown gets longer.
@@ -56,3 +57,4 @@ The properties:
     * **Shield Regeneration** _[hit points/s]_
     * **Shield Component Type** The component which is spawned and regenerate by the shield.
     * **Life Support** Number of supportable storage components _[#vox]_
+    * **Capacity** Capacity of energy reservoir in _[kJ]_
