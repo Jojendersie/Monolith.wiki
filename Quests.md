@@ -11,4 +11,4 @@ What has happened before, explaining the motives of characters and leading to th
 #### intention
 Does the quest has any (hidden) intention to provide the player with a specific resource or information?
 ###list of all quests
-* add links to quests here
+* [[https://github.com/Jojendersie/Monolith/wiki/reverse-engineer-blueprints]]
