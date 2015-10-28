@@ -6,6 +6,7 @@ Progress is generally managed outside of the scope of a single quest to allow la
 A short explanation of what the quest is about.
 #### course
 The general sequence of events that should happen when the player acts according to plan. Since quest progress is not really one dimensional while writing down key points in a list is, they have to only be descriptive enough to get an idea of whats happening.
+Instructions are generally implicitly addressed to the player.
 #### background
 What has happened before, explaining the motives of characters and leading to the current situation?
 #### intention
