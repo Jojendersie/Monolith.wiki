@@ -1,4 +1,4 @@
-Quests in Monolith are more or less loosely connected story's delivered through dialogs and events.
+Quests in Monolith are more or less loosely connected stories delivered through dialogs and events.
 Progress is generally managed outside of the scope of a single quest to allow larger interactions.
 ### general description
  An individual quest description should be created in the following form. Note that not every part has to be filled in, but it might be a good idea to at least think about every aspect.
