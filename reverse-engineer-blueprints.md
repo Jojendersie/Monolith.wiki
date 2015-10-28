@@ -12,5 +12,6 @@ Even so ship construction based on a modular design allows for great creativity 
  * leads to malfunctioning
  * several development steps only produces worse issues
  * result: only some relatively simple blueprints are successfully created and shared with the player
+
 #### intention
 It might be that the player gets exactly the same idea and questions the validity of the monolith-universe.
