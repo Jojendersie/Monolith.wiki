@@ -1,6 +1,6 @@
 Introduction
-### Background
+#### Background
 As ordinary human being with an ordinary job still trying to find your place in the universe not much of interest can be said about you. Sometimes however, an unexpected event can shake the fundamentals of ones personal existence. It can be as trivial as buying a pack of “Eno's crispy chocolate asteroids”. Being one of the few who actually like the artificial taste of this snacks you usually resupply for them at least once a week. Not paying any attention to the huge and flashy print on it: “Win unlimited possibilities!!!” this week, it annoyed you immensely when one of the crispy asteroids turned out to be made of metal instead of chocolate flavored cream. A quick search however showed that this token made you the winner of a promotional event allowing you to design your very own spaceship, a dream fulfilled, that you did not even know you had.
 And here is where the story begins...
-### Intention
+#### Intention
 This start gives the player a new spaceship and for the first time the endless possibilities of space exploration while rendering any previous personal story uninteresting.
