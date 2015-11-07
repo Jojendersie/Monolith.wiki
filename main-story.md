@@ -5,5 +5,5 @@ According to the classic human time system the year is 2102, the solar-system is
 In the freedom of space it got increasingly harder for any government to keep control over it's citizens and private organizations. Those who have the money to invest in their very own spaceship can break out of the old structures and take fate in their own hands.
 While providing opportunities to the individual, it created a perfect environment to criminals of all kind. Even worse, although legal in the earthen laws, are huge companies exploiting people and controlling important resources.
 #### course
- * [https://github.com/Jojendersie/Monolith/wiki/Introduction](Introduction)
- * [https://github.com/Jojendersie/Monolith/wiki/A-new-horizon](Discovery of the Hyperspace engine)
+ * [Introduction](https://github.com/Jojendersie/Monolith/wiki/Introduction)
+ * [Discovery of the Hyperspace engine](https://github.com/Jojendersie/Monolith/wiki/A-new-horizon)
