@@ -27,6 +27,7 @@ Energy will be created out of the void from reactor components. Otherwise the ga
   - X% bonus for each shared side with another storage
 - may contain living beings (live support)
   - compressing humans may lead to uncomfortable feelings ^^
+- stuff stored inside is distributed randomly among the available storage components  
 
 ## Live support
 - enables live support for neighboured storage
@@ -39,6 +40,7 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 ## Engines
 
 ## Hulls
+- simply voxels that absorb much energy before getting destroyed
 
 ## Shields
 - Spawns shield voxels (takes a lot of energy)
@@ -63,6 +65,7 @@ Energy will be created out of the void from reactor components. Otherwise the ga
 ## Miners
 
 ## Assemblers
+- can build any component when the right blueprint and materials are provided
 
 ## Computer
 Version I:
