@@ -12,6 +12,8 @@ We are targeting following features:
 Further Reading:
 * [Components](https://github.com/Jojendersie/Monolith/wiki/Components)
 
-Current Stand (08.03.2014):
-* Technical demo for large dynamic voxel models
-* Font rendering and GUI beginnings
+Current Stand (30.12.2016):
+* rendering large dynamic voxel models
+* Font rendering and GUI
+* physics simulation of collisions
+* functional drives, weapons and cameras
